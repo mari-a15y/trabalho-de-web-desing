@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.cartao {
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.foto-perfil img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #5d9cec;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+.cartao:hover {
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    border-color: #5d9cec;
+}
